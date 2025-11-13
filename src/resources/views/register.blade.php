@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="{{ asset('css/sanitize.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/register.css') }}" />
+    </head>
+
+    <body>
+    <header class="header">
+        <div class="header__inner">
+        <a class="header__logo" href="/">
+            FashionablyLate
+        </a>
+        </div>
+        <div class="form__button">
+                <button class="form__button-submit" type="submit">Login</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="contact__content">
+        <div class="contact__heading">
+            <h2>Register</h2>
+        </div>
+
+        <div class="register-box">
+
+        <form class="form">
+            <div class="input-group">
+                <label for="name">お名前</label>
+                <input type="text" id="name" name="name" required>
+                <div class="form__input--text">
+                <input type="text" name="name" placeholder="山田 太郎" />
+                </div>
+                <div class="form__error">
+                <!--バリデーション機能を実装したら記述します。-->
+            </div>
+            </div>
+            <div class="input-group">
+                <label for="email">メールアドレス</label>
+                <input type="email" id="email" name="email" required>
+                <div class="form__input--text">
+                <input type="email" name="email" placeholder="test@example.com" />
+                </div>
+                <div class="form__error">
+                <!--バリデーション機能を実装したら記述します。-->
+                </div>
+            </div>
+            <div class="input-group">
+                <label for="password">パスワード</label>
+                <input type="password" id="password" name="password" required>
+                <div class="form__input--text">
+                <input type="password" name="password" placeholder="coachtech1106" />
+                </div>
+                <div class="form__error">
+                    <!--バリデーション機能を実装したら記述します。-->
+                </div>
+            </div>
+
+            <div class="form__button">
+                <button class="form__button-submit" type="submit">登録</button>
+            </div>
+
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
