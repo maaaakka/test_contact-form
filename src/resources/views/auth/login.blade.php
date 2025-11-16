@@ -30,7 +30,9 @@
 
         <div class="login-box">
 
-        <form class="form">
+        <!-- <form class="form"> -->
+        <form class="form" action="/login" method="post">
+            @csrf
             <div class="input-group">
                 <label for="email">メールアドレス</label>
                 <input type="email" id="email" name="email" required>
@@ -38,7 +40,9 @@
                 <input type="email" name="email" placeholder="test@example.com" />
                 </div>
                 <div class="form__error">
-                <!--バリデーション機能を実装したら記述します。-->
+                @error('email')
+                {{ $message }}
+                @enderror
                 </div>
             </div>
             <div class="input-group">
@@ -48,7 +52,9 @@
                 <input type="password" name="password" placeholder="coachtech1106" />
                 </div>
                 <div class="form__error">
-                    <!--バリデーション機能を実装したら記述します。-->
+                @error('password')
+                {{ $message }}
+                @enderror
                 </div>
             </div>
 

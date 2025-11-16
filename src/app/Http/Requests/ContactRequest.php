@@ -28,9 +28,9 @@ class ContactRequest extends FormRequest
             'last_name' => ['required', 'string', 'max:8'],
             'gender' => ['required'],
             'email' => ['required', 'string', 'email'],
-            'tel' => ['required', 'numeric', 'max:5'],
+            'tel' => ['required', 'max:5'],
             'address' => ['required'],
-            'content' => ['required|in:1.商品のお届けについて,2.商品の交換について,3.商品トラブル,4.ショップへのお問い合わせ,5.その他'],
+            'content' => ['required'],
             'detail' => ['required', 'max:120']
         ];
     }

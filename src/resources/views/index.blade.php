@@ -148,7 +148,6 @@
                 <span class="form__label--required">※</span>
             </div>
             <div class="form__group-content">
-                
                 <input type="radio" name="gender"  value="male" checked/>
                 <ravel for="gender">男性</ravel>
                 <input type="radio" name="gender" value="female" />
@@ -186,8 +185,18 @@
             <div class="form__group-content">
                 <div class="form__input--text">
                 <input type="tel" name="tel" cols="5" placeholder="080" />
+                <div class="form__error">
+                @error('tel')
+                {{ $message }}
+                @enderror
+                </div>
                 <ravel for="tel">-</ravel>
                 <input type="tel" name="tel" cols="5" placeholder="1234" />
+                <div class="form__error">
+                @error('tel')
+                {{ $message }}
+                @enderror
+                </div>
                 <ravel for="tel">-</ravel>
                 <input type="tel" name="tel" cols="5" placeholder="5678" />
                 </div>

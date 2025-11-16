@@ -15,13 +15,13 @@ class CreateContactsTable extends Migration
     {
         Schema::create('contacts', function (Blueprint $table) {
             $table->id();
-            $table->string('first_name');
-            $table->string('last_name');
+            $table->string('first_name', 8);
+            $table->string('last_name', 8);
             $table->string('gender');
-            $table->string('email');
-            $table->string('tel');
+            $table->string('email')->unique();
+            $table->string('tel', 15);
             $table->string('address');
-            $table->string('building');
+            $table->string('building')->nullable();
             $table->text('content');
             $table->text('detail');
             $table->timestamps();

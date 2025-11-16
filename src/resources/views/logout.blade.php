@@ -24,9 +24,23 @@
             FashionablyLate
         </a>
         </div>
-        <div class="form__button">
+
+        <nav>
+            <ul class="header-nav">
+            <li class="header-nav__item">
+                <a class="header-nav__link" href="/login">Login</a>
+            </li>
+            <li class="header-nav__item">
+            <form>
+                <button class="header-nav__button">ログアウト</button>
+            </form>
+            </li>
+            </ul>
+        </nav>
+
+        <!-- <div class="form__button">
                 <button class="form__button-submit" type="submit">Login</button>
-        </div>
+        </div> -->
     </header>
 
     <main>

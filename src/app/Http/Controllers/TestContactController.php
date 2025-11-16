@@ -6,6 +6,7 @@ namespace App\Http\Controllers;
 use App\Http\Requests\ContactRequest;
 use App\Models\Contact;
 
+
 class TestContactController extends Controller
 {
     public function index()

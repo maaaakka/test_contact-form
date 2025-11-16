@@ -19,4 +19,8 @@ Route::get('/', [TestContactController::class, 'index']);
 
 Route::post('/confirm',[TestContactController::class, 'confirm']);
 
-Route::post('/contacts', [TestContactController::class, 'store']);
+Route::post('/contacts/confirm',[TestContactController::class, 'store']);
+
+// Route::middleware('auth')->group(function () {
+//     Route::get('/register', [AuthController::class, 'index']);
+//     });

@@ -30,35 +30,52 @@
 
         <div class="register-box">
 
-        <form class="form">
-            <div class="input-group">
-                <label for="name">お名前</label>
-                <input type="text" id="name" name="name" required>
+        <!-- <form class="form"> -->
+            <form class="form" action="/register" method="post">
+                @csrf
+            <div class="form__group">
+            <div class="form__group-title">
+                <span class="form__label--item">お名前</span>
+            </div>
+            <div class="form__group-content">
+            <div class="form__input--text">
+                <input type="text" name="name" cols="16" placeholder="例：山田 太郎" value="{{ old('name') }}" />
+                <div class="form__error">
+                @error('name')
+                {{ $message }}
+                @enderror
+                </div>
+            </div>
+            </div>
+            </div>
+
+            <div class="form__group">
+            <div class="form__group-title">
+                <span class="form__label--item">メールアドレス</span>
+            </div>
+            <div class="form__group-content">
                 <div class="form__input--text">
-                <input type="text" name="name" placeholder="山田 太郎" />
+                <input type="email" name="email" placeholder="例：test@example.com" value="{{ old('email') }}" />
                 </div>
                 <div class="form__error">
-                <!--バリデーション機能を実装したら記述します。-->
-            </div>
-            </div>
-            <div class="input-group">
-                <label for="email">メールアドレス</label>
-                <input type="email" id="email" name="email" required>
-                <div class="form__input--text">
-                <input type="email" name="email" placeholder="test@example.com" />
-                </div>
-                <div class="form__error">
-                <!--バリデーション機能を実装したら記述します。-->
+                @error('email')
+                {{ $message }}
+                @enderror
                 </div>
             </div>
+            </div>
+            </div>
+            
             <div class="input-group">
                 <label for="password">パスワード</label>
                 <input type="password" id="password" name="password" required>
                 <div class="form__input--text">
-                <input type="password" name="password" placeholder="coachtech1106" />
+                <input type="password" name="password" placeholder="例：coachtech1106" value="{{ old('password') }}" />
                 </div>
                 <div class="form__error">
-                    <!--バリデーション機能を実装したら記述します。-->
+                @error('password')
+                {{ $message }}
+                @enderror
                 </div>
             </div>
 
