@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\TestContactController;
+use App\Http\Controllers\AuthController;
 
 /*
 |--------------------------------------------------------------------------
@@ -21,6 +22,6 @@ Route::post('/confirm',[TestContactController::class, 'confirm']);
 
 Route::post('/contacts/confirm',[TestContactController::class, 'store']);
 
-// Route::middleware('auth')->group(function () {
-//     Route::get('/register', [AuthController::class, 'index']);
-//     });
+Route::middleware('auth')->group(function () {
+    Route::get('/', [AuthController::class, 'index']);
+});

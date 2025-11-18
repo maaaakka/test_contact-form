@@ -18,17 +18,37 @@
     font-size: 24px;
 }
 
-.contact__content {
-    color: #a08163;
+.login__content {
+    background-color: #eed5bc;
     margin: 0 auto;
     padding: 30px 15px;
     max-width: 1230px;
     text-align: center;
 }
 
-.contact-form__heading {
+.login__heading {
     color: #a08163;
     margin-bottom: 40px;
+    text-align: center;
+}
+
+.header__form--button {
+    margin-top: 30px;
+    text-align: right;
+    padding: 10px;
+    width: 30%;
+    height: 50px;
+    border: none;
+    border-radius: 3px;
+    background: #a08163;
+    color: #fff;
+    cursor: pointer;
+}
+
+.login-box {
+    background: #fff;
+    height: 30%;
+    width: 30%;
     text-align: center;
 }
 
@@ -44,6 +64,12 @@
 
 .form__group-title {
     text-align: left;
+    color: #a08163;
+}
+
+.form__label--item {
+    text-align: left;
+    color: #a08163;
 }
 
 .form__error {
@@ -52,7 +78,7 @@
     text-align: left;
 }
 
-.form__input--text input {
+.form__input--text {
     padding: 10px;
     width: 100%;
     height: 40px;
@@ -75,9 +101,4 @@
     background: #a08163;
     color: #fff;
     cursor: pointer;
-}
-
-.register__link {
-    margin-top: 20px;
-    text-align: center;
 }

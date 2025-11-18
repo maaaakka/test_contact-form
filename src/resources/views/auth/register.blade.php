@@ -13,18 +13,18 @@
     <body>
     <header class="header">
         <div class="header__inner">
-        <a class="header__logo" href="/">
+            <div class="header__logo">
             FashionablyLate
-        </a>
+            </div>
         </div>
-        <div class="form__button">
-                <button class="form__button-submit" type="submit">Login</button>
+        <div class="header__form--button">
+                <a href="/" button class="form__button-submit" type="submit">Login</a>
         </div>
     </header>
 
     <main>
-        <div class="contact__content">
-        <div class="contact__heading">
+        <div class="register__content">
+        <div class="register__heading">
             <h2>Register</h2>
         </div>
 
@@ -33,6 +33,7 @@
         <!-- <form class="form"> -->
             <form class="form" action="/register" method="post">
                 @csrf
+
             <div class="form__group">
             <div class="form__group-title">
                 <span class="form__label--item">お名前</span>
@@ -65,8 +66,25 @@
             </div>
             </div>
             </div>
-            
-            <div class="input-group">
+
+            <div class="form__group">
+            <div class="form__group-title">
+                <span class="form__label--item">パスワード</span>
+            </div>
+            <div class="form__group-content">
+                <div class="form__input--text">
+                <input type="password" name="password" placeholder="例：coachtech1106" value="{{ old('password') }}" />
+                </div>
+                <div class="form__error">
+                @error('password')
+                {{ $message }}
+                @enderror
+                </div>
+            </div>
+            </div>
+            </div>
+
+            <!-- <div class="input-group">
                 <label for="password">パスワード</label>
                 <input type="password" id="password" name="password" required>
                 <div class="form__input--text">
@@ -77,7 +95,7 @@
                 {{ $message }}
                 @enderror
                 </div>
-            </div>
+            </div> -->
 
             <div class="form__button">
                 <button class="form__button-submit" type="submit">登録</button>

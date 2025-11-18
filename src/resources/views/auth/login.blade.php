@@ -13,18 +13,16 @@
     <body>
     <header class="header">
         <div class="header__inner">
-        <a class="header__logo" href="/">
             FashionablyLate
-        </a>
         </div>
-        <div class="form__button">
-                <button class="form__button-submit" type="submit">register</button>
+        <div class="header__form--button">
+                <a href="/register" button class="form__button-submit" type="submit">register</a>
         </div>
     </header>
 
     <main>
-        <div class="contact__content">
-        <div class="contact__heading">
+        <div class="login__content">
+        <div class="login__heading">
             <h2>Login</h2>
         </div>
 
@@ -37,7 +35,7 @@
                 <label for="email">メールアドレス</label>
                 <input type="email" id="email" name="email" required>
                 <div class="form__input--text">
-                <input type="email" name="email" placeholder="test@example.com" />
+                <input type="email" name="email" placeholder="例：test@example.com" />
                 </div>
                 <div class="form__error">
                 @error('email')
@@ -49,7 +47,7 @@
                 <label for="password">パスワード</label>
                 <input type="password" id="password" name="password" required>
                 <div class="form__input--text">
-                <input type="password" name="password" placeholder="coachtech1106" />
+                <input type="password" name="password" placeholder="例：coachtech1106" />
                 </div>
                 <div class="form__error">
                 @error('password')

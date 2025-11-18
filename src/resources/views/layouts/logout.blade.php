@@ -10,13 +10,45 @@
 
     <link rel="stylesheet" href="{{ asset('css/logout.css') }}" />
 
+    @yield('css')
+</head>
+
+<body>
+    <header class="header">
+    <div class="header__inner">
+        <div class="header-utilities">
+        <a class="header__logo" href="/">
+            FashionablyLate
+        </a>
+        <nav>
+            <ul class="header-nav">
+                @if (Auth::check())
+            <li class="header-nav__item">
+                <form class="form" action="/logout" method="post">
+                    @csrf
+                <button class="header-nav__button">ログアウト</button>
+                </form>
+            </li>
+            @endif
+            </ul>
+        </nav>
+        </div>
+    </div>
+    </header>
+
+    <main>
+    @yield('content')
+    </main>
+</body>
+
+</html>
     <!-- @extends('layouts.app')
 
     @section('css')
     <link rel="stylesheet" href="{{ asset('css/logout.css') }}" />
     @endsection -->
 
-    </head>
+    <!-- </head>
     <body>
     <header class="header">
         <div class="header__inner">
@@ -38,21 +70,25 @@
             </ul>
         </nav>
 
-        <!-- <div class="form__button">
+     <div class="form__button">
                 <button class="form__button-submit" type="submit">Login</button>
         </div> -->
-    </header>
+    <!-- </header> -->
 
-    <main>
+    <!-- <main> -->
     <!-- @section('content') -->
+
+    <!-- <form class="form" action="/logout" method="post">
+        @csrf
     <div class="logout__content">
         <div class="logout__heading">
         <h2>ログアウトしました</h2>
         </div>
     </div>
+</form> -->
 
     <!-- @endsection -->
-    </main>
+    <!-- </main>
 </body>
 
-</html>
+</html> -->
