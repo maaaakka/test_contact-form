@@ -13,7 +13,9 @@
     <body>
     <header class="header">
         <div class="header__inner">
+            <a class="header__logo" href="/">
             FashionablyLate
+            </a>
         </div>
         <div class="header__form--button">
                 <a href="/register" button class="form__button-submit" type="submit">register</a>

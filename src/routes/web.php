@@ -25,3 +25,4 @@ Route::post('/contacts/confirm',[TestContactController::class, 'store']);
 Route::middleware('auth')->group(function () {
     Route::get('/', [AuthController::class, 'index']);
 });
+

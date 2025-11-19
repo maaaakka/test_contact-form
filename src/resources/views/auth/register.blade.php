@@ -84,6 +84,17 @@
             </div>
             </div>
 
+            <div class="form__group">
+            <div class="form__group-title">
+                <span class="form__label--item">確認用パスワード</span>
+            </div>
+            <div class="form__group-content">
+            <div class="form__input--text">
+                <input type="password" name="password_confirmation" />
+            </div>
+            </div>
+            </div>
+
             <!-- <div class="input-group">
                 <label for="password">パスワード</label>
                 <input type="password" id="password" name="password" required>
